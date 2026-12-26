@@ -1,4 +1,5 @@
-# Automatic Sensor-Based LED Control System Using STM32
+# LED-Blinking-Using-STM32
+
 
 ## Aim
 
@@ -17,17 +18,10 @@ To interface a digital sensor with an STM32 microcontroller and automatically co
 | 7 | USB cable | 1 |
 
 ## Algorithm
-The sensor continuously detects the required environmental condition.
-The sensor output is given to an STM32 GPIO input pin.
-The STM32 processes the sensor signal.
-If the programmed condition is satisfied, STM32 sets the LED GPIO HIGH.
-Otherwise, it sets the LED GPIO LOW.
-Thus, the LED operates automatically without manual switching.
-
+The sensor continuously detects the required environmental condition. The sensor output is given to an STM32 GPIO input pin. The STM32 processes the sensor signal. If the programmed condition is satisfied, STM32 sets the LED GPIO HIGH. Otherwise, it sets the LED GPIO LOW. Thus, the LED operates automatically without manual switching.
 
 
 ## Program
-```
 #include "main.h"
 
 UART_HandleTypeDef huart2;
@@ -171,11 +165,8 @@ void assert_failed(uint8_t *file, uint32_t line)
 }
 
 #endif
-```
-
-
 ## Circuit Diagram
-<img width="762" height="637" alt="image" src="https://github.com/user-attachments/assets/1599a148-79d7-438c-a1c7-e43771382753" />
+<img width="1920" height="1080" alt="Screenshot (69)" src="https://github.com/user-attachments/assets/7b5a2803-6433-48c0-8cb2-52444738bdaf" />
 
 
 
