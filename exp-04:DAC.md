@@ -87,8 +87,10 @@ To write an assembly language program in 8086 to generate Sawtooth and Square wa
 ---
 
 ## Model Graph
-<img width="676" height="583" alt="560074931-61a26d29-1914-4a4d-a42e-de2d5ead0560" src="https://github.com/user-attachments/assets/d0b667fe-07ee-44c8-94eb-4b0dede77ab4" />
-<img width="728" height="618" alt="560075219-3807f9cd-2959-43ac-8cac-697d6bcac417" src="https://github.com/user-attachments/assets/e18eb6fc-5d18-4a59-8dca-f90260dfb85d" />
+
+<img width="978" height="1280" alt="WhatsApp Image 2026-12-26 at 1 19 50 PM" src="https://github.com/user-attachments/assets/b15affeb-447f-44e1-afcd-629ac5d15123" />
+
+
 
 
 
