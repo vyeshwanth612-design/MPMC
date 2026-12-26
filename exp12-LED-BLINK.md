@@ -1,5 +1,4 @@
-# LED-Blinking-Using-STM32
-
+# Automatic Sensor-Based LED Control System Using STM32
 
 ## Aim
 
@@ -165,8 +164,9 @@ void assert_failed(uint8_t *file, uint32_t line)
 }
 
 #endif
-## Circuit Diagram
-<img width="1920" height="1080" alt="Screenshot (69)" src="https://github.com/user-attachments/assets/7b5a2803-6433-48c0-8cb2-52444738bdaf" />
+## OUTPUT
+<img width="420" height="761" alt="d3d30888-2cec-4d69-ac69-651f29b06229" src="https://github.com/user-attachments/assets/f0ab30f3-5036-491d-ae94-e38073699960" />
+
 
 
 
